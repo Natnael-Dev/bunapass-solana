@@ -1,0 +1,20 @@
+# build and dependencies
+target/
+node_modules/
+.anchor/
+test-ledger/
+.surfpool/
+.next/
+dist/
+*.log
+.DS_Store
+# secrets and local keys (never commit)
+keys/
+.env
+.env.local
+.env.*.local
+CLAUDE.local.md
+# evidence and caches
+evidence-cache/
+.vercel/
+scratch/

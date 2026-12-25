@@ -1,0 +1,33 @@
+{
+  "name": "bunapass",
+  "version": "0.1.0",
+  "description": "BunaPass: EUDR compliance passports for Ethiopian coffee on Solana",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Natnael-Dev/bunapass-solana.git"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "anchor:build": "anchor build",
+    "anchor:test": "anchor test --validator legacy",
+    "anchor:deploy:devnet": "anchor deploy --provider.cluster devnet"
+  },
+  "devDependencies": {
+    "@anchor-lang/core": "1.2.2",
+    "@solana/attestation": "^2.1.0",
+    "@solana/kit": "^8.6.0",
+    "@types/chai": "^4.3.20",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.0.0",
+    "chai": "^4.5.0",
+    "mocha": "^11.7.2",
+    "ts-mocha": "^11.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9.0"
+  }
+}
